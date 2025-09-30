@@ -1,0 +1,534 @@
+/* general */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.clear {
+    clear: both;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: "Source Code Pro", sans-serif;
+}
+
+li {
+    list-style: none;
+}
+
+/* End general */
+.hero-section {
+    height: 100vh;
+    background: url("https://routeegy.github.io/Fokir/img/header.jpeg") no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.1);
+    z-index: 1;
+}
+
+.navbar {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.navbar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff0066;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #ff0066;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-content p {
+    margin: 10px 0;
+    color: #fff;
+    font-weight: bold;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    color: #ff0066;
+    margin: 20px 0;
+}
+
+.subheading {
+    font-size: 1.5rem;
+    margin-top: 10px;
+}
+
+.about {
+    /* background-color: blue; */
+    padding: 50px 0 0px;
+}
+
+.about .about-img {
+    /* background-color:cadetblue; */
+    width: 40%;
+    float: left;
+    border: 8px solid #555555;
+    border-radius: 10px;
+}
+
+.about .about-img img {
+    width: 100%;
+    display: block;
+}
+
+.about .about-img .wrapper {
+    transform: translate(30px, 30px);
+    position: relative;
+}
+
+.about .about-img .wrapper .overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+    position: absolute;
+    top: 110%;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition: top 0.5s;
+}
+
+.about .about-img .wrapper:hover .overlay {
+    top: 0;
+}
+
+.about .about-text {
+    /* background-color:chocolate; */
+    width: 60%;
+    float: right;
+    padding: 50px;
+}
+
+.about .about-text p {
+    margin: 30px 0;
+    line-height: 1.6;
+    color: #555555;
+}
+
+.about .about-text p::before {
+    width: 3px;
+    height: 25px;
+    background-color: red;
+    /* position: absolute; */
+}
+
+.about .about-text ul li {
+    margin: 20px 0;
+    color: #555555;
+}
+
+.about .about-text ul {
+    list-style: none;
+}
+
+.about .about-text ul li {
+    float: left;
+    width: 50%;
+}
+
+.about .about-text ul li span {
+    font-weight: bold;
+    color: #333333;
+}
+
+.services {
+    background-color: #DFDFDF;
+    padding: 55px 0px;
+}
+
+.services .text h2 {
+    text-transform: capitalize;
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+}
+
+.services .cards {
+    display: flex;
+    padding-top: 30px;
+    gap: 20px;
+}
+
+.services .cards .card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 20px;
+    transition: 1s;
+}
+
+.services .cards .card:hover {
+    background-color: white;
+    border-radius: 8px;
+}
+
+.services .cards .card i {
+    color: red;
+    font-size: 1.5rem;
+}
+
+.services .cards .card p {
+    font-size: 1rem;
+    color: #333333;
+    text-align: center;
+}
+
+.services .cards .card img {
+    width: 100%;
+}
+
+.divider {
+    position: relative;
+    height: 2px;
+    width: 150px;
+    background-color: #ff4a7d;
+    margin: 30px auto 0px;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    position: absolute;
+    height: 2px;
+    background-color: #ff4a7d;
+}
+
+.divider::before {
+    width: 50px;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.divider::after {
+    width: 80px;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.protofoli {
+    background-color: #fff;
+}
+
+.protofoli .cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-top: 30px;
+    gap: 20px;
+    overflow: hidden;
+}
+
+.protofoli .cards .card {
+    width: calc(33.33% - calc(40px / 3));
+    /* background-color: beige; */
+    text-align: center;
+    position: relative;
+}
+
+/*----can't make shadow when hover in images (F-way) */
+/* .protofoli .cards .card img{
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+  }
+  .overlayin{
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: none;
+    background-color: red;
+    z-index: 200;
+  }
+  .overlayin:hover{
+    display: block;
+  } */
+/* (S-way) */
+.protofoli .cards .card img {
+    max-width: 100%;
+    max-height: 100%;
+    display: block;
+}
+
+.protofoli .cards .card:hover {
+    opacity: 0.5;
+}
+
+/* -------- */
+.timeline {
+    padding: 55px 0px;
+    background-color: #DFDFDF;
+}
+
+.timeline .cards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.timeline .cards .card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.timeline .cards .card i {
+    color: #ff0066;
+    font-size: 2rem;
+    margin-bottom: 4px;
+}
+
+.timeline .cards .card h2 {
+    margin-bottom: 4px;
+}
+
+.feedback-card {
+    position: relative;
+    max-width: 700px;
+    margin: 33px auto;
+    background-color: #f2f2f2;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+}
+
+.card-corner {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 150px;
+    height: 150px;
+    background-color: #ff2d55;
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+.client-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    object-fit: cover;
+    z-index: 1;
+    margin-right: 30px;
+    margin-left: 30px;
+}
+
+.card-content {
+    max-width: 700px;
+}
+
+.card-content h3 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.location {
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.feedback-text {
+    font-style: italic;
+    font-size: 16px;
+    color: #444;
+}
+
+.stars {
+    margin-top: 15px;
+    color: #ffc107;
+    font-size: 20px;
+}
+
+.dots {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+.dot {
+    display: inline-block;
+    height: 12px;
+    width: 12px;
+    border-radius: 50%;
+    background-color: #ccc;
+    margin: 0 5px;
+}
+
+.dot.active {
+    background-color: #ff2d55;
+}
+
+.blogCard {
+    background-color: white;
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 0px;
+}
+
+.blogCard img {
+    width: 100%;
+}
+
+.blogCard .content {
+    padding: 10px 10px;
+    text-transform: capitalize;
+}
+
+.blogCard .content .date {
+    margin-bottom: 4px;
+    color: #444;
+    font-size: 0.8rem;
+}
+
+.blogCard .content h2 {
+    font-size: 1.2rem;
+}
+
+.blogCard .content .desc {
+    margin: 4px 0px 8px;
+    color: #444;
+    font-size: 0.9rem;
+    text-transform: lowercase;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    text-align: left;
+    margin: 35px 0px;
+}
+
+.input-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.input-row input {
+    flex: 1;
+    min-width: 250px;
+}
+
+.contact-form button {
+    width: fit-content;
+    background-color: #ff2d55;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #e6224a;
+}
+
+.footer {
+    background-color: #2e2e2e;
+    color: #fff;
+    text-align: center;
+    padding: 30px 20px;
+    font-family: "Arial", sans-serif;
+}
+
+.footer .social-icons {
+    margin-bottom: 15px;
+}
+
+.footer .social-icons a {
+    color: white;
+    margin: 0 10px;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.footer .social-icons a:hover {
+    color: #ff2d55;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 16px;
+}
+
+.footer span {
+    color: #ff2d55;
+    font-weight: bold;
+}
